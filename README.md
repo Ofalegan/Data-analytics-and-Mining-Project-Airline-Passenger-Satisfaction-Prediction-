@@ -14,4 +14,4 @@
 |---|---|---|
 | Falegan Olalekan Ayodeji| 
 | Adeyanju Stephnora Oluchi | 
-  Benjamin debou Singah
+  Benjamin Debou Singah
